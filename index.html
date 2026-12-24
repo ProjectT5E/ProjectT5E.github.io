@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project T5E: Volvo S60L scans and prints</title>
+<meta name="description" content="3D scans and 3D printed parts for the 2016 Volvo S60L: the headlight, the front corner, the engine bay and a headlight intake in progress.">
+<meta property="og:title" content="Project T5E: Volvo S60L scans and prints">
+<meta property="og:description" content="Spin the 3D scans of a 2016 S60L front end and follow the headlight intake build.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231a3fc4'/%3E%3Ccircle cx='16' cy='16' r='10' fill='%23111'/%3E%3Ccircle cx='16' cy='16' r='5.5' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <nav aria-label="Main">
+    <a class="brand" href="#top" id="top"><span class="dot"></span><span data-name>Project T5E</span></a>
+    <a href="#scans">Scans</a>
+    <a href="#intake">Intake</a>
+    <a href="#method">How I scan</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="intro">
+    <h1>Volvo S60L scans and prints</h1>
+    <p>I’m 3D scanning the front end of my 2016 S60L and printing parts for it. These are the real scans, so grab one and turn it around.</p>
+  </div>
+  <div class="viewer">
+    <div id="stage" role="group" aria-label="3D scan viewer">
+      <img id="poster" src="img/poster.webp" alt="3D scan of the S60L driver’s side headlight housing">
+      <p id="status" role="status"></p>
+      <div class="moves">
+        <button data-move="left" aria-label="Turn left">←</button>
+        <button data-move="right" aria-label="Turn right">→</button>
+        <button data-move="out" aria-label="Zoom out">−</button>
+        <button data-move="in" aria-label="Zoom in">+</button>
+      </div>
+    </div>
+    <div class="tabs">
+      <button data-model="intake-fitted" data-view="-0.45,0.45,1.5,1.62" data-caption="Version 7 of the intake, placed in the scanned headlight opening. The colors are its three printed pieces.">Intake in the car</button>
+      <button data-model="headlight" data-view="-0.5,0.45,1.5,1.7" data-caption="Driver’s side headlight, off the car. About 465 × 357 × 193 mm.">Headlight</button>
+      <button data-model="front-corner" data-view="-0.45,0.45,1.5,1.62" data-caption="Front corner with the headlight out and the hood closed.">Front corner</button>
+      <button data-model="engine-bay" data-view="-0.45,0.8,1.3,1.75" data-caption="The same corner with the hood open, back to the air box.">Hood open</button>
+    </div>
+    <p id="caption"></p>
+  </div>
+</header>
+
+<main>
+<section class="band" id="scans">
+  <h2>Three scans of the driver’s side front end</h2>
+  <p class="lead">Use them to design brackets, ducts, trim or your own headlight project. The versions above are slimmed down for the web. The full files are much more detailed.</p>
+  <ul class="scans">
+    <li>
+      <h3>Headlight</h3>
+      <p>The whole housing off the car, including the back and the mounting loops. Cleaned up from the raw scan.</p>
+      <p class="get" data-download="headlight"></p>
+    </li>
+    <li>
+      <h3>Front corner, hood closed</h3>
+      <p>The empty headlight opening with the bumper, fender and hood edges around it. Good for checking how a part sits against the body.</p>
+      <p class="get" data-download="front-corner"></p>
+    </li>
+    <li>
+      <h3>Front corner, hood open</h3>
+      <p>The headlight pocket and the space behind it. Good for routing something from the headlight back into the bay.</p>
+      <p class="get" data-download="engine-bay"></p>
+    </li>
+  </ul>
+  <p class="note"><b>Check the size before you print.</b> The scans are in millimeters, but I haven’t confirmed the scale with calipers yet. On the headlight scan, the two top mounting loops are 263 mm apart, center to center. Measure yours and compare.</p>
+</section>
+
+<section class="ask" id="request">
+  <div class="band">
+    <div>
+      <h2>Want a scan? Just ask.</h2>
+      <p class="lead">Email me or message me on Instagram and I’ll send you the files. If you need a part of the car that isn’t here yet, tell me what it is and what you’re making.</p>
+    </div>
+    <p class="links" data-links="Scan request"></p>
+  </div>
+</section>
+
+<section class="blue" id="intake">
+  <div class="band">
+    <h2>The headlight intake</h2>
+    <p class="lead">It takes the place of the driver’s side headlight and ducts outside air straight to the filter. It’s built for looks and sound first.</p>
+    <ol class="steps">
+      <li class="done"><b>Scan and design</b><span>Seven versions, each fitted against the scans on screen.</span></li>
+      <li class="now"><b>Test print in PLA</b><span>Version 7 is the one being printed, to check the fit on the car.</span></li>
+      <li><b>Fix what doesn’t fit</b><span>Mostly the mounting loops and the top edge by the hood.</span></li>
+      <li><b>Final print in ASA</b><span>Version 9 is drawn up in a plastic that can take engine bay heat.</span></li>
+    </ol>
+    <div class="split">
+      <figure>
+        <img src="img/airflow.jpg" width="1840" height="960" loading="lazy" alt="Two airflow simulations side by side. Version 9 has less fast, orange-colored flow where the pipe meets the filter than version 7.">
+        <figcaption>Simulated air speed from the pipe (bottom) into the filter (top left), version 7 and version 9.</figcaption>
+      </figure>
+      <div>
+        <h3>What the airflow simulations say</h3>
+        <p>With the air box left open, only about 22% of the air reaching the filter comes from outside. Sealing the box takes that to about 99%.</p>
+        <p>Reshaping the pipe and its cover for version 9 cut the suction the engine has to pull by about 12% compared with version 7 in the same sealed box.</p>
+        <p>These are computer estimates at full throttle, standing still. Nothing has been measured on the car yet.</p>
+      </div>
+    </div>
+    <p class="note plain"><b>My car has a GruppeM ram air intake.</b> This duct is designed around the GruppeM air box and filter, so it isn’t made to fit the stock air box. GruppeM isn’t involved in this project and doesn’t endorse it.</p>
+    <p class="note"><b>This is a prototype for shows and off-road use.</b> It removes a headlight, so it isn’t for driving on public roads. It also has no debris screen yet.</p>
+    <p class="get" data-download="intake"></p>
+  </div>
+</section>
+
+<section class="band" id="method">
+  <h2>How I scan the car</h2>
+  <div class="photos">
+    <figure class="wide"><img src="img/front-corner.jpg" width="1400" height="1159" loading="lazy" alt="White Volvo S60L front corner with the headlight removed and round scanning markers stuck around the opening"><figcaption>Headlight out, markers on. Smooth white paint gives a scanner nothing to follow, so the dots do that job.</figcaption></figure>
+    <figure><img src="img/engine-bay.jpg" width="1100" height="1382" loading="lazy" alt="The same corner with the hood open, showing markers across the bumper, air box and headlight pocket"><figcaption>Hood open for the second pass, with markers carried back over the air box.</figcaption></figure>
+    <figure><img src="img/ruler.jpg" width="1400" height="788" loading="lazy" alt="A blue ruler lying across the empty headlight opening"><figcaption>A ruler in the opening gives a rough check on scale.</figcaption></figure>
+    <figure><img src="img/pocket.jpg" width="1000" height="1081" loading="lazy" alt="Looking through the headlight pocket to the round face of the air filter"><figcaption>The target: the filter, seen through the headlight pocket.</figcaption></figure>
+  </div>
+  <dl class="kit">
+    <div><dt>Car</dt><dd>2016 Volvo S60L Inscription</dd></div>
+    <div><dt>Scanner</dt><dd>Creality CR-Scan Ferret</dd></div>
+    <div><dt>Printer</dt><dd>Bambu Lab P1P</dd></div>
+  </dl>
+</section>
+
+<section class="about" id="about">
+  <div class="band">
+    <h2>I want P3 Volvos to be popular, and cheap to modify</h2>
+    <div>
+      <p>P3 is the platform under my S60L and the other Volvos of its generation. I think they deserve a much bigger modding scene, and the cost of parts shouldn’t be what stops people.</p>
+      <p>So I want parts and files to be as accessible as possible, for anyone who wants to create something of their own. Take a scan, change it, print it, and make it better.</p>
+      <p><b>I never gatekeep.</b> If you want to know how I did something, ask me.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="contact" id="contact">
+  <div class="band">
+    <h2>Building something for your Volvo?</h2>
+    <p class="lead">Send me questions, fit reports or photos of what you make with the scans.</p>
+    <p class="links" data-links="Hello from your website"></p>
+    <p class="fine">A personal project, not affiliated with or endorsed by Volvo Cars or GruppeM. Parts and scans are shared as they are, so check the fit and safety of anything you put on your car.</p>
+  </div>
+</footer>
+<script src="config.js"></script>
+<script src="page.js"></script>
+<script src="viewer.js" defer></script>
+</body>
+</html>
