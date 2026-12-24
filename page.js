@@ -19,7 +19,12 @@
   document.querySelectorAll('[data-download]').forEach(p => {
     const url = S.downloads[p.dataset.download];
     if (url) p.append(link('Download the files', url, 'button'));
-    else if (p.dataset.download === 'intake') p.textContent = 'Print files will be shared once the test print fits.';
+    else if (p.dataset.download === 'intake') {
+      const tag = document.createElement('span');
+      tag.className = 'progress';
+      tag.textContent = 'Download: in progress';
+      p.append(tag, 'The print files will go here once the test print fits.');
+    }
     else p.append(link('Email me for this scan', mail('Scan request: ' + p.parentNode.querySelector('h3').textContent)));
   });
 }
