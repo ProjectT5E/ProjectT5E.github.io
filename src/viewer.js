@@ -12,6 +12,7 @@ const status = document.getElementById('status');
 const tabs = [...document.querySelectorAll('[data-model]')];
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const cache = {};
+const VERSION = '3'; // raise this when a model file changes, so browsers fetch the new one
 let renderer, scene, camera, controls, current, wanted, visible = true, queued = false, spin = !calm;
 
 function draw() {
@@ -61,7 +62,7 @@ async function load(name) {
   if (cache[name]) return cache[name];
   const buf = window.MODELS?.[name]
     ? Uint8Array.from(atob(window.MODELS[name]), c => c.charCodeAt(0)).buffer
-    : await fetch(`models/${name}.bin`).then(r => { if (!r.ok) throw Error(r.status); return r.arrayBuffer(); });
+    : await fetch(`models/${name}.bin?v=${VERSION}`).then(r => { if (!r.ok) throw Error(r.status); return r.arrayBuffer(); });
   const n = new DataView(buf).getUint32(0, true);
   const head = JSON.parse(new TextDecoder().decode(new Uint8Array(buf, 4, n)));
   const group = new Group();

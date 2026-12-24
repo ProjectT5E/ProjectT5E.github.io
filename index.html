@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <header class="hero">
@@ -34,7 +34,7 @@
   </div>
   <div class="viewer">
     <div id="stage" role="group" aria-label="3D scan viewer">
-      <img id="poster" src="img/poster.webp" alt="3D scan of the S60L driver’s side headlight housing">
+      <img id="poster" src="img/poster.webp?v=3" alt="3D scan of the S60L driver’s side headlight housing">
       <p id="status" role="status"></p>
       <div class="moves">
         <button data-move="left" aria-label="Turn left">←</button>
@@ -44,7 +44,7 @@
       </div>
     </div>
     <div class="tabs">
-      <button data-model="intake-fitted" data-view="-0.45,0.45,1.5,1.62" data-caption="Version 7 of the intake, placed in the scanned headlight opening. The colors are its three printed pieces.">Intake in the car</button>
+      <button data-model="intake-fitted" data-view="0.6,0.4,1.4,1.62" data-caption="Version 9 of the intake, the latest design, placed in the scanned headlight opening. Each color is a separate printed piece.">Intake in the car</button>
       <button data-model="headlight" data-view="-0.5,0.45,1.5,1.7" data-caption="Driver’s side headlight, off the car. About 465 × 357 × 193 mm.">Headlight</button>
       <button data-model="front-corner" data-view="-0.45,0.45,1.5,1.62" data-caption="Front corner with the headlight out and the hood closed.">Front corner</button>
       <button data-model="engine-bay" data-view="-0.45,0.8,1.3,1.75" data-caption="The same corner with the hood open, back to the air box.">Hood open</button>
@@ -150,8 +150,8 @@
     <p class="fine">A personal project, not affiliated with or endorsed by Volvo Cars or GruppeM. Parts and scans are shared as they are, so check the fit and safety of anything you put on your car.</p>
   </div>
 </footer>
-<script src="config.js"></script>
-<script src="page.js"></script>
-<script src="viewer.js" defer></script>
+<script src="config.js?v=3"></script>
+<script src="page.js?v=3"></script>
+<script src="viewer.js?v=3" defer></script>
 </body>
 </html>
