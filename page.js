@@ -18,7 +18,7 @@
 
   document.querySelectorAll('[data-download]').forEach(p => {
     const url = S.downloads[p.dataset.download];
-    if (url) p.append(link('Download the files', url, 'button'));
+    if (url) p.append(link('Download on Printables', url, 'button'));
     else if (p.dataset.download === 'intake') {
       const tag = document.createElement('span');
       tag.className = 'progress';

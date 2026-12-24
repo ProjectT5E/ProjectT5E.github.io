@@ -7,13 +7,14 @@ window.SITE = {
   // { label: 'Instagram', url: 'https://www.instagram.com/yourname' },
   socials: [
     { label: 'Instagram @project.t5e', url: 'https://www.instagram.com/project.t5e/' },
+    { label: 'Printables', url: 'https://www.printables.com/@pt5e_5907966' },
   ],
 
   // Paste a Printables (or other) link between the quotes and the download button turns on.
   downloads: {
-    'headlight': '',
-    'front-corner': '',
-    'engine-bay': '',
+    'headlight': 'https://www.printables.com/model/1976187-volvo-s60-headlight-p3-2016',
+    'front-corner': 'https://www.printables.com/model/1976187-volvo-s60-headlight-p3-2016',
+    'engine-bay': 'https://www.printables.com/model/1976187-volvo-s60-headlight-p3-2016',
     'intake': '',
   },
 };
