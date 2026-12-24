@@ -96,7 +96,7 @@ async function show(tab) {
     if (current) scene.remove(current);
     scene.add(current = group);
     const [x, y, z, d] = tab.dataset.view.split(',').map(Number);
-    camera.position.copy(new Vector3(x, y, z).setLength(d * Math.max(1, 1.25 / camera.aspect)));
+    camera.position.copy(new Vector3(x, y, z).setLength(d * Math.max(1, 1.5 / camera.aspect)));
     controls.target.set(0, 0, 0);
     status.textContent = '';
     poster.hidden = true;
