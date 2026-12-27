@@ -12,7 +12,7 @@ const status = document.getElementById('status');
 const tabs = [...document.querySelectorAll('[data-model]')];
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const cache = {};
-const VERSION = '4'; // raise this when a model file changes, so browsers fetch the new one
+const VERSION = '5'; // raise this when a model file changes, so browsers fetch the new one
 let renderer, scene, camera, controls, current, wanted, visible = true, queued = false, spin = !calm;
 
 function draw() {
