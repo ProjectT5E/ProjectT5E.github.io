@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <header class="hero">
@@ -24,6 +24,7 @@
     <a class="brand" href="#top" id="top"><span class="dot"></span><span data-name>Project T5E</span></a>
     <a href="#scans">Scans</a>
     <a href="#intake">Intake</a>
+    <a href="#progress">Progress</a>
     <a href="#method">How I scan</a>
     <a href="#about">About</a>
     <a href="#contact">Contact</a>
@@ -34,7 +35,7 @@
   </div>
   <div class="viewer">
     <div id="stage" role="group" aria-label="3D scan viewer">
-      <img id="poster" src="img/poster.webp?v=3" alt="3D scan of the S60L driver’s side headlight housing">
+      <img id="poster" src="img/poster.webp?v=4" alt="3D scan of the S60L driver’s side headlight housing">
       <p id="status" role="status"></p>
       <div class="moves">
         <button data-move="left" aria-label="Turn left">←</button>
@@ -44,7 +45,7 @@
       </div>
     </div>
     <div class="tabs">
-      <button data-model="intake-fitted" data-view="0.6,0.4,1.4,1.62" data-caption="Version 9 of the intake, the latest design, placed in the scanned headlight opening. Each color is a separate printed piece.">Intake in the car</button>
+      <button data-model="intake-fitted" data-view="0.6,0.4,1.4,1.62" data-caption="The latest full set of parts, placed in the scanned headlight opening. Each color is a separate printed piece. Shape G, below, is the next version.">Intake in the car</button>
       <button data-model="headlight" data-view="-0.5,0.45,1.5,1.7" data-caption="Driver’s side headlight, off the car. About 465 × 357 × 193 mm.">Headlight</button>
       <button data-model="front-corner" data-view="-0.45,0.45,1.5,1.62" data-caption="Front corner with the headlight out and the hood closed.">Front corner</button>
       <button data-model="engine-bay" data-view="-0.45,0.8,1.3,1.75" data-caption="The same corner with the hood open, back to the air box.">Hood open</button>
@@ -93,10 +94,10 @@
     <p class="lead">It takes the place of the driver’s side headlight and ducts outside air straight to the filter. It’s built for looks and sound first.</p>
     <p class="get" data-download="intake"></p>
     <ol class="steps">
-      <li class="done"><b>Scan and design</b><span>Seven versions, each fitted against the scans on screen.</span></li>
-      <li class="now"><b>Test print in PLA</b><span>Version 7 is the one being printed, to check the fit on the car.</span></li>
-      <li><b>Fix what doesn’t fit</b><span>Mostly the mounting loops and the top edge by the hood.</span></li>
-      <li><b>Final print in ASA</b><span>Version 9 is drawn up in a plastic that can take engine bay heat.</span></li>
+      <li class="done"><b>Scan and design</b><span>Seven whole-intake shapes compared in airflow simulations. Shape G won.</span></li>
+      <li class="now"><b>Test print in PLA</b><span>The mounting bracket goes first, because everything else bolts to it.</span></li>
+      <li><b>Fix what doesn’t fit</b><span>Mostly the mounting loops and the edges around the headlight opening.</span></li>
+      <li><b>Final print in ASA</b><span>Thicker walls, in a plastic that can take engine bay heat.</span></li>
     </ol>
     <div class="split">
       <figure>
@@ -104,7 +105,7 @@
         <figcaption>Simulated air speed from the pipe (bottom) into the filter (top left), version 7 and version 9.</figcaption>
       </figure>
       <div>
-        <h3>What the airflow simulations say</h3>
+        <h3>What the first airflow simulations showed</h3>
         <p>With the air box left open, only about 22% of the air reaching the filter comes from outside. Sealing the box takes that to about 99%.</p>
         <p>Reshaping the pipe and its cover for version 9 cut the suction the engine has to pull by about 12% compared with version 7 in the same sealed box.</p>
         <p>These are computer estimates at full throttle, standing still. Nothing has been measured on the car yet.</p>
@@ -112,6 +113,88 @@
     </div>
     <p class="note plain"><b>My car has a GruppeM ram air intake.</b> This duct is designed around the GruppeM air box and filter, so it isn’t made to fit the stock air box. GruppeM isn’t involved in this project and doesn’t endorse it.</p>
     <p class="note"><b>This is a prototype for shows and off-road use.</b> It removes a headlight, so it isn’t for driving on public roads. It also has no debris screen yet.</p>
+  </div>
+</section>
+
+<section class="progress-log" id="progress">
+  <div class="band">
+    <h2>Seven shapes, and the one I picked</h2>
+    <p class="lead">Each shape runs from the headlight face to the filter as one model. I ran them all through the same airflow simulation and picked G, the best all-rounder. It’s now split into parts that can be printed, but none of them have been printed or fitted yet.</p>
+    <ul class="shapes">
+    <li>
+      <img src="img/shape-a.jpg" width="556" height="277" loading="lazy" alt="Computer model of shape A in the headlight opening: same size, wider pipe">
+      <h3>A Same size, wider pipe</h3>
+      <p>Extra drag about 0.8 hp<br>Keeps about 90% of the ram pressure</p>
+    </li>
+    <li>
+      <img src="img/shape-b.jpg" width="556" height="277" loading="lazy" alt="Computer model of shape B in the headlight opening: bigger">
+      <h3>B Bigger</h3>
+      <p>Extra drag about 1.0 hp<br>Keeps about 90% of the ram pressure</p>
+    </li>
+    <li>
+      <img src="img/shape-c.jpg" width="556" height="277" loading="lazy" alt="Computer model of shape C in the headlight opening: smaller">
+      <h3>C Smaller</h3>
+      <p>Extra drag about 0.6 hp<br>Keeps about 95% of the ram pressure</p>
+    </li>
+    <li>
+      <img src="img/shape-d.jpg" width="556" height="277" loading="lazy" alt="Computer model of shape D in the headlight opening: lipped oval">
+      <h3>D Lipped oval</h3>
+      <p>Extra drag about 0.4 hp<br>Keeps about 88% of the ram pressure</p>
+    </li>
+    <li>
+      <img src="img/shape-e.jpg" width="556" height="277" loading="lazy" alt="Computer model of shape E in the headlight opening: squared-off">
+      <h3>E Squared-off</h3>
+      <p>Extra drag about 0.7 hp<br>Keeps about 82% of the ram pressure</p>
+    </li>
+    <li>
+      <img src="img/shape-f.jpg" width="556" height="277" loading="lazy" alt="Computer model of shape F in the headlight opening: full outline, sloped in">
+      <h3>F Full outline, sloped in</h3>
+      <p>Extra drag about 1.4 hp<br>Keeps about 89% of the ram pressure</p>
+    </li>
+    <li class="pick">
+      <img src="img/shape-g.jpg" width="556" height="277" loading="lazy" alt="Computer model of shape G in the headlight opening: shaped for airflow">
+      <h3>G Shaped for airflow <em>Picked</em></h3>
+      <p>Extra drag about 0.4 hp<br>Keeps about 93% of the ram pressure</p>
+    </li>
+    <li>
+      <img src="img/shape-previous.jpg" width="556" height="277" loading="lazy" alt="Computer model of the previous intake in the headlight opening: previous parts">
+      <h3>Previous parts</h3>
+      <p>Extra drag about 0.6 hp<br>Keeps about 99% of the ram pressure</p>
+    </li>
+    </ul>
+    <p class="small">Simulated at 100 mph and full throttle. Extra drag is compared with the closed factory headlight. The bodywork is simplified in these pictures. Gaps under about 0.3 hp or 5% are too small to trust.</p>
+    <div class="results">
+      <div>
+        <h3>Horsepower gained or lost against the previous parts</h3>
+        <p class="small">Best case at full throttle with the air box sealed and the extra drag taken off.</p>
+        <table>
+        <thead><tr><td></td><th scope="col">25 <i>mph</i></th><th scope="col">50 <i>mph</i></th><th scope="col">75 <i>mph</i></th><th scope="col">100 <i>mph</i></th><th scope="col">125 <i>mph</i></th></tr></thead>
+        <tbody>
+        <tr><th scope="row"><b>G</b> <span>Shaped for airflow</span></th><td style="background:#d7e2f0">+0.2</td><td style="background:#d7e2f0">+0.2</td><td style="background:#d7e2f0">+0.2</td><td style="background:#cbdbf0">+0.3</td><td style="background:#bed4f0">+0.4</td></tr>
+        <tr><th scope="row"><b>D</b> <span>Lipped oval</span></th><td style="background:#d7e2f0">+0.2</td><td style="background:#d7e2f0">+0.2</td><td style="background:#d7e2f0">+0.2</td><td style="background:#e4e9f0">+0.1</td><td style="background:#e4e9f0">+0.1</td></tr>
+        <tr><th scope="row"><b>C</b> <span>Smaller</span></th><td style="background:#d7e2f0">+0.2</td><td style="background:#d7e2f0">+0.2</td><td style="background:#e4e9f0">+0.1</td><td style="background:#e4e9f0">+0.1</td><td style="background:#f0f0f0">0</td></tr>
+        <tr><th scope="row"><span>Previous parts</span></th><td style="background:#f0f0f0">0</td><td style="background:#f0f0f0">0</td><td style="background:#f0f0f0">0</td><td style="background:#f0f0f0">0</td><td style="background:#f0f0f0">0</td></tr>
+        <tr><th scope="row"><b>A</b> <span>Same size, wider pipe</span></th><td style="background:#d7e2f0">+0.2</td><td style="background:#d7e2f0">+0.2</td><td style="background:#f0f0f0">0</td><td style="background:#f0dbd9">−0.2</td><td style="background:#f0b0ab">−0.6</td></tr>
+        <tr><th scope="row"><b>E</b> <span>Squared-off</span></th><td style="background:#d7e2f0">+0.2</td><td style="background:#e4e9f0">+0.1</td><td style="background:#f0e5e4">−0.1</td><td style="background:#f0c5c2">−0.4</td><td style="background:#f09b94">−0.8</td></tr>
+        <tr><th scope="row"><b>B</b> <span>Bigger</span></th><td style="background:#d7e2f0">+0.2</td><td style="background:#e4e9f0">+0.1</td><td style="background:#f0e5e4">−0.1</td><td style="background:#f0bbb6">−0.5</td><td style="background:#f0857d">−1.0</td></tr>
+        <tr><th scope="row"><b>F</b> <span>Full outline</span></th><td style="background:#d7e2f0">+0.2</td><td style="background:#e4e9f0">+0.1</td><td style="background:#f0d0ce">−0.3</td><td style="background:#f09b94">−0.8</td><td style="background:#f07066">−1.7</td></tr>
+        </tbody>
+        </table>
+        <p class="small">25, 75 and 125 mph are worked out from the 50 and 100 mph runs. Gaps under 0.3 hp are too small to trust.</p>
+      </div>
+      <div>
+        <h3>Where the engine makes its power</h3>
+        <p class="small">Horsepower by engine rpm, peaking at 240 hp at 5,600 rpm.</p>
+        <svg viewBox="0 0 600 306" role="img" aria-label="Line chart of engine power against rpm. It climbs to 240 hp at 5,600 rpm, and the band from 4,800 to 6,200 rpm is marked as where full throttle pulls happen.">
+          <rect x="408" y="20" width="134" height="250" fill="#1a3fc4" opacity=".1"/><rect x="44" y="20" width="57" height="250" fill="#555b69" opacity=".12"/>
+          <path d="M44 270H590" stroke="#d9dce3"/><text x="36" y="275" text-anchor="end">0</text><path d="M44 225H590" stroke="#d9dce3"/><text x="36" y="230" text-anchor="end">50</text><path d="M44 179H590" stroke="#d9dce3"/><text x="36" y="184" text-anchor="end">100</text><path d="M44 134H590" stroke="#d9dce3"/><text x="36" y="139" text-anchor="end">150</text><path d="M44 88H590" stroke="#d9dce3"/><text x="36" y="93" text-anchor="end">200</text><path d="M44 43H590" stroke="#d9dce3"/><text x="36" y="48" text-anchor="end">250</text>
+          <text x="44" y="292" text-anchor="middle">1,000</text><text x="140" y="292" text-anchor="middle">2,000</text><text x="236" y="292" text-anchor="middle">3,000</text><text x="331" y="292" text-anchor="middle">4,000</text><text x="427" y="292" text-anchor="middle">5,000</text><text x="523" y="292" text-anchor="middle">6,000</text>
+          <path d="M44.0 244.5 L53.6 237.7 L63.2 230.2 L72.7 221.9 L82.3 212.8 L91.9 203.0 L101.5 198.5 L111.1 194.0 L120.6 189.6 L130.2 185.1 L139.8 180.6 L149.4 176.2 L158.9 171.7 L168.5 167.2 L178.1 162.8 L187.7 158.3 L197.3 153.8 L206.8 149.4 L216.4 144.9 L226.0 140.4 L235.6 136.0 L245.2 131.5 L254.7 127.0 L264.3 122.5 L273.9 118.1 L283.5 113.6 L293.1 109.1 L302.6 104.7 L312.2 100.2 L321.8 95.7 L331.4 91.3 L340.9 86.8 L350.5 82.3 L360.1 77.9 L369.7 73.4 L379.3 68.9 L388.8 66.5 L398.4 64.1 L408.0 61.8 L417.6 59.6 L427.2 57.4 L436.7 56.2 L446.3 55.1 L455.9 54.2 L465.5 53.3 L475.1 52.6 L484.6 51.9 L494.2 53.3 L503.8 54.8 L513.4 56.5 L522.9 58.3 L532.5 60.4 L542.1 62.6 L551.7 66.8 L561.3 71.3 L570.8 76.0 L580.4 80.9 L590.0 86.1" fill="none" stroke="#1a3fc4" stroke-width="2.5" stroke-linejoin="round"/><circle cx="485" cy="52" r="5.5" fill="#1a3fc4" stroke="#fff" stroke-width="2"/>
+        </svg>
+        <p class="small">Full throttle pulls mostly stay in the blue band, so that’s where the intake matters most. In the gray band the turbo is still spooling. The curve is drawn through Volvo’s published peak power and torque range. The ends are sketched.</p>
+      </div>
+    </div>
+    <p class="note"><b>These are small numbers.</b> No shape is likely to change how the car feels to drive, so looks and sound still count. Everything here is a computer estimate. Nothing has been measured on the car.</p>
   </div>
 </section>
 
@@ -152,6 +235,6 @@
 </footer>
 <script src="config.js?v=4"></script>
 <script src="page.js?v=5"></script>
-<script src="viewer.js?v=4" defer></script>
+<script src="viewer.js?v=5" defer></script>
 </body>
 </html>
