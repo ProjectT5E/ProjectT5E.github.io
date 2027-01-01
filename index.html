@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 <header class="hero">
@@ -163,12 +163,38 @@
     </li>
     </ul>
     <p class="small">Simulated at 100 mph and full throttle. Extra drag is compared with the closed factory headlight. The bodywork is simplified in these pictures. Gaps under about 0.3 hp or 5% are too small to trust.</p>
-    <div class="results">
+    <h3 class="sub" id="airflow">Design G against the previous parts</h3>
+    <p class="lead">I simulated the finished G parts and the previous parts again under the same conditions. There’s no real difference in power between them.</p>
+    <div class="flow">
+      <figure><img src="img/flow-previous.jpg" width="950" height="1200" loading="lazy" alt="Airflow lines through the previous parts, seen from above. The air is fastest, shown nearly white, along the whole narrow pipe."><figcaption><b>Previous parts.</b> The narrow pipe keeps the air fast all the way to the filter.</figcaption></figure>
+      <figure><img src="img/flow-g.jpg" width="950" height="1200" loading="lazy" alt="Airflow lines through design G, seen from above. The air is slower in the wider pipe, then speeds up and swirls just before the filter."><figcaption><b>Design G.</b> The wider pipe slows the air down, but it gets squeezed and swirls just before the filter.</figcaption></figure>
       <div>
-        <h3>Horsepower comparison: being rerun</h3>
-        <p class="small">I took the first horsepower table down. A new simulation of the finished G parts showed that the earlier model leaked air near the filter, which made the numbers look better than they should. The new comparison will go here when it’s done.</p>
-        <p class="small">The drag and ram pressure figures above aren’t affected.</p>
+        <p class="scale"><span>0</span><span>20</span><span>40</span><span>60 mph</span></p>
+        <p class="small">Air speed inside the intake, seen from above. Outside air comes in at the bottom and the filter is at the top left.</p>
+        <p>G’s pipe is wider, which helps, but a ledge at the filter end takes that gain back. G adds a little less drag and the previous parts keep a little more ram pressure.</p>
+        <p>Added up, G comes out 0.1 to 0.3 hp behind from 25 to 125 mph. Gaps under about 0.3 hp are too small to trust, so I call it even.</p>
       </div>
+    </div>
+    <div class="results">
+      <figure><img src="img/shape-compare.jpg" width="1200" height="1200" loading="lazy" alt="The previous parts and design G side by side, from above and from the front. Design G has a wider pipe and a much larger opening at the filter."><figcaption>The two designs at the same scale. Each color is a separate part.</figcaption></figure>
+      <div>
+        <table class="versus">
+        <thead><tr><td></td><th scope="col">Previous parts</th><th scope="col">Design G</th></tr></thead>
+        <tbody>
+        <tr><th scope="row">Suction at the engine <i>lower is better</i></th><td>760 Pa</td><td>875 Pa</td></tr>
+        <tr><th scope="row">Outside air reaching the filter</th><td>over 99.9%</td><td>about 99.5%</td></tr>
+        <tr><th scope="row">Tightest spot in the pipe</th><td>76 cm²</td><td>90 cm²</td></tr>
+        <tr><th scope="row">Opening at the filter</th><td>89 cm²</td><td>157 cm²</td></tr>
+        <tr><th scope="row">Air speed at the tightest spot</th><td>44 mph</td><td>37 mph</td></tr>
+        <tr><th scope="row">Extra drag at 100 mph</th><td>0.6 hp</td><td>0.4 hp</td></tr>
+        <tr><th scope="row">Ram pressure kept at 100 mph</th><td>99%</td><td>93%</td></tr>
+        </tbody>
+        </table>
+        <p class="small">Simulated at 50 mph and full throttle with a sealed air box, unless the row says 100 mph. The filter’s resistance is an assumed value, the same for both.</p>
+        <p class="small">An earlier version of this page showed G slightly ahead. That model leaked air near the filter, which made G look better than it is, so I took those numbers down.</p>
+      </div>
+    </div>
+    <div class="results">
       <div>
         <h3>Where the engine makes its power</h3>
         <p class="small">Horsepower by engine rpm, peaking at 240 hp at 5,600 rpm.</p>
@@ -180,8 +206,8 @@
         </svg>
         <p class="small">Full throttle pulls mostly stay in the blue band, so that’s where the intake matters most. In the gray band the turbo is still spooling. The curve is drawn through Volvo’s published peak power and torque range. The ends are sketched.</p>
       </div>
+      <p class="note"><b>These are small numbers.</b> Neither design is likely to change how the car feels to drive, so looks and sound still count. Everything here is a computer estimate. Nothing has been measured on the car.</p>
     </div>
-    <p class="note"><b>These are small numbers.</b> No shape is likely to change how the car feels to drive, so looks and sound still count. Everything here is a computer estimate. Nothing has been measured on the car.</p>
   </div>
 </section>
 
