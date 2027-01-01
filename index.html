@@ -94,7 +94,7 @@
     <p class="lead">It takes the place of the driver’s side headlight and ducts outside air straight to the filter. It’s built for looks and sound first.</p>
     <p class="get" data-download="intake"></p>
     <ol class="steps">
-      <li class="done"><b>Scan and design</b><span>Seven whole-intake shapes compared in airflow simulations. Shape G won.</span></li>
+      <li class="done"><b>Scan and design</b><span>Seven whole-intake shapes compared in airflow simulations. I’m going ahead with shape G.</span></li>
       <li class="now"><b>Test print in PLA</b><span>The mounting bracket goes first, because everything else bolts to it.</span></li>
       <li><b>Fix what doesn’t fit</b><span>Mostly the mounting loops and the edges around the headlight opening.</span></li>
       <li><b>Final print in ASA</b><span>Thicker walls, in a plastic that can take engine bay heat.</span></li>
@@ -119,7 +119,7 @@
 <section class="progress-log" id="progress">
   <div class="band">
     <h2>Seven shapes, and the one I picked</h2>
-    <p class="lead">Each shape runs from the headlight face to the filter as one model. I ran them all through the same airflow simulation and picked G, the best all-rounder. It’s now split into parts that can be printed, but none of them have been printed or fitted yet.</p>
+    <p class="lead">Each shape runs from the headlight face to the filter as one model. I ran them all through the same airflow simulation and picked G, which adds the least drag along with D. It’s now split into parts that can be printed, but none of them have been printed or fitted yet.</p>
     <ul class="shapes">
     <li>
       <img src="img/shape-a.jpg" width="556" height="277" loading="lazy" alt="Computer model of shape A in the headlight opening: same size, wider pipe">
@@ -165,22 +165,9 @@
     <p class="small">Simulated at 100 mph and full throttle. Extra drag is compared with the closed factory headlight. The bodywork is simplified in these pictures. Gaps under about 0.3 hp or 5% are too small to trust.</p>
     <div class="results">
       <div>
-        <h3>Horsepower gained or lost against the previous parts</h3>
-        <p class="small">Best case at full throttle with the air box sealed and the extra drag taken off.</p>
-        <table>
-        <thead><tr><td></td><th scope="col">25 <i>mph</i></th><th scope="col">50 <i>mph</i></th><th scope="col">75 <i>mph</i></th><th scope="col">100 <i>mph</i></th><th scope="col">125 <i>mph</i></th></tr></thead>
-        <tbody>
-        <tr><th scope="row"><b>G</b> <span>Shaped for airflow</span></th><td style="background:#d7e2f0">+0.2</td><td style="background:#d7e2f0">+0.2</td><td style="background:#d7e2f0">+0.2</td><td style="background:#cbdbf0">+0.3</td><td style="background:#bed4f0">+0.4</td></tr>
-        <tr><th scope="row"><b>D</b> <span>Lipped oval</span></th><td style="background:#d7e2f0">+0.2</td><td style="background:#d7e2f0">+0.2</td><td style="background:#d7e2f0">+0.2</td><td style="background:#e4e9f0">+0.1</td><td style="background:#e4e9f0">+0.1</td></tr>
-        <tr><th scope="row"><b>C</b> <span>Smaller</span></th><td style="background:#d7e2f0">+0.2</td><td style="background:#d7e2f0">+0.2</td><td style="background:#e4e9f0">+0.1</td><td style="background:#e4e9f0">+0.1</td><td style="background:#f0f0f0">0</td></tr>
-        <tr><th scope="row"><span>Previous parts</span></th><td style="background:#f0f0f0">0</td><td style="background:#f0f0f0">0</td><td style="background:#f0f0f0">0</td><td style="background:#f0f0f0">0</td><td style="background:#f0f0f0">0</td></tr>
-        <tr><th scope="row"><b>A</b> <span>Same size, wider pipe</span></th><td style="background:#d7e2f0">+0.2</td><td style="background:#d7e2f0">+0.2</td><td style="background:#f0f0f0">0</td><td style="background:#f0dbd9">−0.2</td><td style="background:#f0b0ab">−0.6</td></tr>
-        <tr><th scope="row"><b>E</b> <span>Squared-off</span></th><td style="background:#d7e2f0">+0.2</td><td style="background:#e4e9f0">+0.1</td><td style="background:#f0e5e4">−0.1</td><td style="background:#f0c5c2">−0.4</td><td style="background:#f09b94">−0.8</td></tr>
-        <tr><th scope="row"><b>B</b> <span>Bigger</span></th><td style="background:#d7e2f0">+0.2</td><td style="background:#e4e9f0">+0.1</td><td style="background:#f0e5e4">−0.1</td><td style="background:#f0bbb6">−0.5</td><td style="background:#f0857d">−1.0</td></tr>
-        <tr><th scope="row"><b>F</b> <span>Full outline</span></th><td style="background:#d7e2f0">+0.2</td><td style="background:#e4e9f0">+0.1</td><td style="background:#f0d0ce">−0.3</td><td style="background:#f09b94">−0.8</td><td style="background:#f07066">−1.7</td></tr>
-        </tbody>
-        </table>
-        <p class="small">25, 75 and 125 mph are worked out from the 50 and 100 mph runs. Gaps under 0.3 hp are too small to trust.</p>
+        <h3>Horsepower comparison: being rerun</h3>
+        <p class="small">I took the first horsepower table down. A new simulation of the finished G parts showed that the earlier model leaked air near the filter, which made the numbers look better than they should. The new comparison will go here when it’s done.</p>
+        <p class="small">The drag and ram pressure figures above aren’t affected.</p>
       </div>
       <div>
         <h3>Where the engine makes its power</h3>
